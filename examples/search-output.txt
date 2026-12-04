@@ -1,0 +1,10 @@
+$ python3 plan_trace_search.py examples/traces refund
+review-trace.jsonl:1 s1 2026-12-04T10:00:00Z [text/note] - — Reviewer asked for the refund policy wording to be checked
+review-trace.jsonl:2 s2 2026-12-04T10:02:00Z [audio/note] evidence/review-call.mp3 — Voice note: refund window is 30 days, not 14
+review-trace.jsonl:3 s2 2026-12-04T10:05:00Z [text/approve] - — Approved after the refund wording was fixed to 30 days
+
+$ python3 plan_trace_search.py examples/traces production --kind send
+deploy-trace.jsonl:4 s3 2026-12-04T09:11:00Z [text/send] - — Production deploy sent to 12,000 users
+
+$ python3 plan_trace_search.py examples/traces deploy --count
+3

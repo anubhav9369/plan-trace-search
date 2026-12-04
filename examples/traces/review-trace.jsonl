@@ -1,0 +1,4 @@
+{"step_id": "s1", "ts": "2026-12-04T10:00:00Z", "modality": "text", "kind": "note", "ref": "", "note": "Reviewer asked for the refund policy wording to be checked"}
+{"step_id": "s2", "ts": "2026-12-04T10:02:00Z", "modality": "audio", "kind": "note", "ref": "evidence/review-call.mp3", "note": "Voice note: refund window is 30 days, not 14"}
+{"step_id": "s2", "ts": "2026-12-04T10:05:00Z", "modality": "text", "kind": "approve", "ref": "", "note": "Approved after the refund wording was fixed to 30 days"}
+{"step_id": "s3", "ts": "2026-12-04T10:10:00Z", "modality": "text", "kind": "send", "ref": "", "note": "Summary sent to the review team"}
